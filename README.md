@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi, I'm Poojitha 
+B.Tech Computer Science Engineering Student
+Currently learning Python, Artificial Intelligence and Machine Learning.
+Interests
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
 
-<!--
-**poojitha972/poojitha972** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Technologies
+- java
+-  Python
+- Git
+- GitHub
 
-Here are some ideas to get you started:
+Projects
+- SafeScan AI – AI-powered phishing and scam detection system.
+- Local LLM-Based Secure Document Summarization System – Privacy-focused document summarization using local LLMs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Learning
+- Python Programming
+- AI & Machine Learning
+- NLP and LLMs
+ Always curious to learn new technologies and build useful projects.
